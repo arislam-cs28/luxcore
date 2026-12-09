@@ -1,3 +1,6 @@
 Part,Quantity,Specification
 Arduino NanoV3.0,1,Replacement board
-Proboard,1,5cmX7cm
+Protoboard,1,5cmX7cm
+TFT LCD Display Module,1,1.28in
+AA Battery Case,1,Holds 4 batteries
+AA Batteries,4,used for Case
